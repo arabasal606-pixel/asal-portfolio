@@ -9,6 +9,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  administration: write  # برای فعال‌سازی خودکار Pages توسط configure-pages
 
 concurrency:
   group: pages
