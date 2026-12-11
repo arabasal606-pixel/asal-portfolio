@@ -1,5 +1,7 @@
 // تمام اطلاعات اپ اینجا جمع شده — برای تغییر محتوا فقط همین فایل را ویرایش کنید.
 
+import { GH_USER, ghPages, ghRepo, ghProfile } from './site-config.js'
+
 export const profile = {
   name: 'عسل',
   fullName: 'عسل عرب',
@@ -54,8 +56,8 @@ export const projects = [
     gradient: 'linear-gradient(135deg, #f6d365, #fda085)',
     category: 'اپلیکیشن',
     tags: ['React + Vite', 'بازی‌محور', 'آموزشی'],
-    live: 'https://atefeh-arab.github.io/kiddo-money/',
-    repo: 'https://github.com/atefeh-arab/kiddo-money',
+    live: ghPages('kiddo-money'),
+    repo: ghRepo('kiddo-money'),
   },
   {
     slug: 'nexus-shop',
@@ -74,8 +76,8 @@ export const projects = [
     gradient: 'linear-gradient(135deg, #4facfe, #00f2fe)',
     category: 'فروشگاه',
     tags: ['فروشگاه آنلاین', 'JavaScript'],
-    live: 'https://atefeh-arab.github.io/nexus-shop/',
-    repo: 'https://github.com/atefeh-arab/nexus-shop',
+    live: ghPages('nexus-shop'),
+    repo: ghRepo('nexus-shop'),
   },
   {
     slug: 'lumeira',
@@ -93,7 +95,7 @@ export const projects = [
     gradient: 'linear-gradient(135deg, #e0a3b8, #c4856c)',
     category: 'لندینگ',
     tags: ['Landing', 'GSAP', 'RTL'],
-    live: 'https://atefeh-arab.github.io/web-portfolio/sites/lumiera/index.html',
+    live: ghPages('web-portfolio', 'sites/lumiera/index.html'),
   },
   {
     slug: 'nudea',
@@ -111,8 +113,8 @@ export const projects = [
     gradient: 'linear-gradient(135deg, #f78ca0, #f9748f)',
     category: 'فروشگاه',
     tags: ['فروشگاه', 'پنل مدیریت', 'JavaScript'],
-    live: 'https://atefeh-arab.github.io/rokad-emy/',
-    repo: 'https://github.com/atefeh-arab/rokad-emy',
+    live: ghPages('rokad-emy'),
+    repo: ghRepo('rokad-emy'),
   },
   {
     slug: 'gsap-showcase',
@@ -130,7 +132,7 @@ export const projects = [
     gradient: 'linear-gradient(135deg, #43e97b, #38f9d7)',
     category: 'انیمیشن',
     tags: ['GSAP', 'Draggable', 'Flip'],
-    live: 'https://atefeh-arab.github.io/web-portfolio/sites/gsap-showcase/index.html',
+    live: ghPages('web-portfolio', 'sites/gsap-showcase/index.html'),
   },
   {
     slug: 'khordo',
@@ -148,7 +150,7 @@ export const projects = [
     gradient: 'linear-gradient(135deg, #c79081, #dfa579)',
     category: 'محتوایی',
     tags: ['Next.js', 'React', 'Map'],
-    live: 'https://atefeh-arab.github.io/web-portfolio/sites/khordo/index.html',
+    live: ghPages('web-portfolio', 'sites/khordo/index.html'),
   },
   {
     slug: 'target-app',
@@ -167,7 +169,8 @@ export const projects = [
     gradient: 'linear-gradient(135deg, #a78bfa, #7c3aed)',
     category: 'اپلیکیشن',
     tags: ['PWA', 'JavaScript', 'Tailwind CSS'],
-    live: 'sites/target-app/index.html', // داخل خود پورتفولیو (public/sites/target-app)
+    // داخل خود پورتفولیو (public/sites/target-app) — با base درست در هر آدرسی کار می‌کند
+    live: `${import.meta.env?.BASE_URL ?? '/'}sites/target-app/index.html`,
   },
 ]
 
@@ -176,9 +179,9 @@ export const categories = ['همه', ...new Set(projects.map((p) => p.category))
 export const contacts = [
   {
     name: 'گیت‌هاب',
-    handle: 'atefeh-arab',
+    handle: GH_USER,
     icon: 'github',
-    href: 'https://github.com/atefeh-arab',
+    href: ghProfile(),
   },
   {
     name: 'تلگرام',

@@ -25,6 +25,14 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+        env:
+          # در Settings → Secrets and variables → Actions → Variables قابل تنظیم است
+          VITE_GH_USER: ${{ vars.VITE_GH_USER }}
+          VITE_BASE: ${{ vars.VITE_BASE }}
+      - uses: actions/configure-pages@v5
+        with:
+          # اگر Pages هنوز روی مخزن روشن نشده باشد، همین مرحله آن را فعال می‌کند
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

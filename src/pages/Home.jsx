@@ -69,7 +69,7 @@ export default function Home() {
         </motion.div>
         <motion.div className="center" variants={fadeUp}>
           <Link to="/projects" className="btn btn-ghost">
-            دیدن همه‌ی ۷ پروژه
+            دیدن همه‌ی {projects.length.toLocaleString('fa-IR')} پروژه
           </Link>
         </motion.div>
       </section>
