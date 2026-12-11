@@ -20,7 +20,7 @@ export const profile = {
     { icon: 'palette', label: 'طراح رابط کاربری فارسی و RTL' },
   ],
   stats: [
-    { value: '۷+', label: 'پروژه زنده', icon: 'laptop' },
+    { value: '۹+', label: 'پروژه زنده', icon: 'laptop' },
     { value: '۵+', label: 'تکنولوژی', icon: 'layers' },
     { value: '۱۰۰٪', label: 'انرژی برای یادگیری', icon: 'bolt' },
   ],
@@ -28,7 +28,7 @@ export const profile = {
     { step: '۰۱', title: 'کنجکاوی', text: 'با یک سوال ساده شروع شد: «این‌ها را چطور می‌سازند؟» — و همان سوال من را به دنیای کامپیوتر کشاند.' },
     { step: '۰۲', title: 'یادگیری', text: 'در رشته شبکه و نرم‌افزار مدرسه و با تمرین‌های شبانه‌روزی، مبانی برنامه‌نویسی و طراحی وب را یاد گرفتم.' },
     { step: '۰۳', title: 'ساختن', text: 'به‌جای توقف در تمرین، پروژه‌های واقعی ساختم؛ از فروشگاه آنلاین تا اپ آموزش سواد مالی کودکان.' },
-    { step: '۰۴', title: 'امروز', text: 'هفتمین پروژه‌ی زنده‌ام منتشر شده و هر روز در حال یادگیری چیزهای جدید و ساختن ایده‌های تازه‌ام.' },
+    { step: '۰۴', title: 'امروز', text: 'نهمین پروژه‌ی زنده‌ام منتشر شده و هر روز در حال یادگیری چیزهای جدید و ساختن ایده‌های تازه‌ام.' },
   ],
 }
 
@@ -175,6 +175,44 @@ export const projects = [
     tags: ['PWA', 'JavaScript', 'Tailwind CSS'],
     live: `${import.meta.env?.BASE_URL ?? './'}sites/target-app/`,
     repo: `${ghRepo(GH_REPO)}/tree/main/public/sites/target-app`,
+  },
+  {
+    slug: 'gsap-demo',
+    title: 'آزمایشگاه حرکت · GSAP',
+    short: 'سناریوی اسکرول‌محور معرفی مدرسه با پارالاکس و پین‌شدن',
+    description:
+      'دموی تعاملی انیمیشن اسکرول با GSAP و ScrollTrigger؛ پارالاکس، پین‌شدن بخش‌ها و ریتم حرکتی روان در یک سناریوی معرفی مدرسه. همه‌چیز در یک فایل کاملاً آفلاین و بدون نیاز به اینترنت.',
+    features: [
+      'پارالاکس و پین‌شدن بخش‌ها با ScrollTrigger',
+      'ریتم حرکتی روان و ۶۰fps',
+      'سناریوی کامل معرفی مدرسه',
+      'کاملاً آفلاین — همه‌چیز در یک فایل',
+    ],
+    icon: 'spark',
+    gradient: 'linear-gradient(135deg, #667eea, #764ba2)',
+    category: 'انیمیشن',
+    tags: ['GSAP', 'ScrollTrigger', 'Motion'],
+    live: `${import.meta.env?.BASE_URL ?? './'}sites/gsap-demo/`,
+    repo: `${ghRepo(GH_REPO)}/tree/main/public/sites/gsap-demo`,
+  },
+  {
+    slug: 'mahalleh-yar',
+    title: 'محله‌یار · سامانه خدمات شهری',
+    short: 'ثبت و پیگیری شفاف مشکلات محله میان شهروند، شورا و شهرداری',
+    description:
+      'محله‌یار یک سامانه تحت وب است که شهروندان مشکلات محله‌شان را ثبت می‌کنند، شورای محله پیگیری می‌کند و شهرداری نتیجه را می‌بیند. هدف آن شفافیت و مشارکت مدنی در سطح محله است.',
+    features: [
+      'ثبت مشکلات محله توسط شهروندان',
+      'پیگیری توسط شورای محله',
+      'نمایش نتیجه به شهرداری',
+      'رابط کاربری فارسی و کاملاً ریسپانسیو',
+    ],
+    icon: 'museum',
+    gradient: 'linear-gradient(135deg, #59bbae, #2d8a7f)',
+    category: 'وب‌اپ',
+    tags: ['React', 'Vite', 'Civic Tech'],
+    live: 'https://site-e63382b806714205b2ad6f846fc99bfc.freebuff.page',
+    repo: null,
   },
 ]
 
