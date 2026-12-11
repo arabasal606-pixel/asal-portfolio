@@ -1,6 +1,6 @@
 // تمام اطلاعات اپ اینجا جمع شده — برای تغییر محتوا فقط همین فایل را ویرایش کنید.
 
-import { GH_USER, ghPages, ghRepo, ghProfile } from './site-config.js'
+import { GH_USER, GH_REPO, ghPages, ghRepo, ghProfile } from './site-config.js'
 
 export const profile = {
   name: 'عسل',
@@ -169,8 +169,12 @@ export const projects = [
     gradient: 'linear-gradient(135deg, #a78bfa, #7c3aed)',
     category: 'اپلیکیشن',
     tags: ['PWA', 'JavaScript', 'Tailwind CSS'],
-    // داخل خود پورتفولیو (public/sites/target-app) — با base درست در هر آدرسی کار می‌کند
-    live: `${import.meta.env?.BASE_URL ?? '/'}sites/target-app/index.html`,
+    // فایل‌هایش داخل همین مخزن است (public/sites/target-app) و روی GitHub Pages سرو می‌شود؛
+    // در حالت توسعه محلی از همان مسیر نسبی استفاده می‌کنیم.
+    live: import.meta.env?.DEV
+      ? `${import.meta.env.BASE_URL}sites/target-app/index.html`
+      : ghPages(GH_REPO, 'sites/target-app/'),
+    repo: `${ghRepo(GH_REPO)}/tree/main/public/sites/target-app`,
   },
 ]
 
