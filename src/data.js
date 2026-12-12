@@ -20,7 +20,7 @@ export const profile = {
     { icon: 'palette', label: 'طراح رابط کاربری فارسی و RTL' },
   ],
   stats: [
-    { value: '۱۰+', label: 'پروژه زنده', icon: 'laptop' },
+    { value: '۸+', label: 'پروژه زنده', icon: 'laptop' },
     { value: '۵+', label: 'تکنولوژی', icon: 'layers' },
     { value: '۱۰۰٪', label: 'انرژی برای یادگیری', icon: 'bolt' },
   ],
@@ -28,7 +28,7 @@ export const profile = {
     { step: '۰۱', title: 'کنجکاوی', text: 'با یک سوال ساده شروع شد: «این‌ها را چطور می‌سازند؟» — و همان سوال من را به دنیای کامپیوتر کشاند.' },
     { step: '۰۲', title: 'یادگیری', text: 'در رشته شبکه و نرم‌افزار مدرسه و با تمرین‌های شبانه‌روزی، مبانی برنامه‌نویسی و طراحی وب را یاد گرفتم.' },
     { step: '۰۳', title: 'ساختن', text: 'به‌جای توقف در تمرین، پروژه‌های واقعی ساختم؛ از فروشگاه آنلاین تا اپ آموزش سواد مالی کودکان.' },
-    { step: '۰۴', title: 'امروز', text: 'دهمین پروژه‌ی زنده‌ام منتشر شده و هر روز در حال یادگیری چیزهای جدید و ساختن ایده‌های تازه‌ام.' },
+    { step: '۰۴', title: 'امروز', text: 'هشتمین پروژه‌ی زنده‌ام منتشر شده و هر روز در حال یادگیری چیزهای جدید و ساختن ایده‌های تازه‌ام.' },
   ],
 }
 
@@ -175,44 +175,6 @@ export const projects = [
     tags: ['PWA', 'JavaScript', 'Tailwind CSS'],
     live: `${import.meta.env?.BASE_URL ?? './'}sites/target-app/`,
     repo: `${ghRepo(GH_REPO)}/tree/main/public/sites/target-app`,
-  },
-  {
-    slug: 'rokad-web',
-    title: 'رکاد وب · Rokad Web',
-    short: 'لندینگ هنرستان استارتاپی رکاد',
-    description:
-      'وب‌سایت هنرستان استارتاپی رکاد؛ معرفی اکوسیستم آموزشی نوجوان کارآفرین، بخش‌های هنرستان، کالج، کلوپ و مدرسه دخترانه، همراه با رویدادها، افتخارات و وبلاگ.',
-    features: [
-      'معرفی هنرستان، کالج، کلوپ و مدرسه دخترانه',
-      'بخش رویدادها و افتخارات',
-      'وبلاگ و مقالات آموزشی',
-      'طراحی کاملاً فارسی و ریسپانسیو',
-    ],
-    icon: 'web',
-    gradient: 'linear-gradient(135deg, #38ecdc, #8d4dff)',
-    category: 'لندینگ',
-    tags: ['Next.js', 'React', 'Tailwind'],
-    live: `${import.meta.env?.BASE_URL ?? './'}sites/rokad-web/`,
-    repo: `${ghRepo(GH_REPO)}/tree/main/public/sites/rokad-web`,
-  },
-  {
-    slug: 'rokad-college',
-    title: 'رکاد کالج · Rokad College',
-    short: 'کالج مهارت‌محور رکاد برای نوجوانان',
-    description:
-      'کالج رکاد؛ یادگیری مهارت‌های کاربردی از پایه تا حرفه‌ای با پروژه‌های واقعی و همراهی اساتید و منتورها. طراحی مدرن با انیمیشن‌های تعاملی.',
-    features: [
-      'معرفی دوره‌ها و مسیرهای یادگیری',
-      'پروژه‌های واقعی و منتورشیپ',
-      'رابط کاربری مدرن و تعاملی',
-      'کاملاً فارسی و ریسپانسیو',
-    ],
-    icon: 'graduation',
-    gradient: 'linear-gradient(135deg, #a068ff, #38ecdc)',
-    category: 'آموزشی',
-    tags: ['React', 'Vite', 'Tailwind'],
-    live: `${import.meta.env?.BASE_URL ?? './'}sites/rokad-college/`,
-    repo: `${ghRepo(GH_REPO)}/tree/main/public/sites/rokad-college`,
   },
   {
     slug: 'mahalleh-yar',
