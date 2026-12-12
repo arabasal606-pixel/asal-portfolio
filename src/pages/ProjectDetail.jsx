@@ -11,6 +11,13 @@ export default function ProjectDetail() {
   if (index === -1) return <Navigate to="/projects" replace />
 
   const p = projects[index]
+  // لینک زنده را به آدرس مطلق تبدیل می‌کنیم تا در مسیرهای تو در تو (HashRouter)
+  // و روی GitHub Pages همیشه درست باز شود.
+  const liveHref = p.live
+    ? /^https?:/i.test(p.live)
+      ? p.live
+      : new URL(p.live, window.location.origin + (window.location.pathname || '/')).href
+    : null
   const prev = projects[(index - 1 + projects.length) % projects.length]
   const next = projects[(index + 1) % projects.length]
 
@@ -27,7 +34,7 @@ export default function ProjectDetail() {
         {p.live ? (
           <motion.a
             className="pd-shot"
-            href={p.live}
+            href={liveHref}
             target="_blank"
             rel="noopener noreferrer"
             title="مشاهده‌ی زنده"
@@ -46,10 +53,10 @@ export default function ProjectDetail() {
           <h1>{p.title}</h1>
           <p className="lead">{p.short}</p>
           <div className="pd-actions">
-            {p.live && (
+            {liveHref && (
               <a
                 className="btn btn-primary"
-                href={p.live}
+                href={liveHref}
                 target="_blank"
                 rel="noopener noreferrer"
               >

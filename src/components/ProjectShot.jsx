@@ -24,13 +24,22 @@ function coverOf(slug) {
 export function shotSources(project) {
   const cover = coverOf(project.slug)
   const local = `${import.meta.env.BASE_URL}screenshots/${project.slug}.jpg`
+  // نشانی زنده را به مطلق تبدیل می‌کنیم تا سرویس‌های اسکرین‌شات (thum.io/mshots)
+  // برای پروژه‌های خودمیزبان نسبی هم بتوانند آن را بارگذاری کنند.
+  const liveAbs = project.live
+    ? /^https?:/i.test(project.live)
+      ? project.live
+      : (typeof window !== 'undefined'
+          ? new URL(project.live, window.location.origin + (window.location.pathname || '/')).href
+          : project.live)
+    : ''
   return [
     ...(cover ? [cover] : []),
     local,
-    ...(/^https?:/.test(project.live || '')
+    ...(liveAbs && /^https?:/i.test(liveAbs)
       ? [
-          `https://image.thum.io/get/width/1280/crop/800/noanalytics/${project.live}`,
-          `https://s0.wp.com/mshots/v1/${encodeURIComponent(project.live)}?w=1280&h=800`,
+          `https://image.thum.io/get/width/1280/crop/800/noanalytics/${liveAbs}`,
+          `https://s0.wp.com/mshots/v1/${encodeURIComponent(liveAbs)}?w=1280&h=800`,
         ]
       : []),
   ]
@@ -38,7 +47,8 @@ export function shotSources(project) {
 
 function hostOf(url) {
   try {
-    return new URL(url, window.location.href).host
+    if (/^https?:/i.test(url || '')) return new URL(url).host
+    return new URL(url, window.location.origin + (window.location.pathname || '/')).host
   } catch {
     return ''
   }
