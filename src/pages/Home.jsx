@@ -6,7 +6,11 @@ import ProjectCard from '../components/ProjectCard.jsx'
 import { profile, projects, skills } from '../data.js'
 
 export default function Home() {
-  const featured = projects.slice(0, 3)
+  const featured = [
+    projects.find((p) => p.slug === 'kiddo-money'),
+    projects.find((p) => p.slug === 'nexus-shop'),
+    projects.find((p) => p.slug === 'mahalleh-yar'),
+  ].filter(Boolean)
 
   return (
     <Page title="خانه">
