@@ -37,6 +37,7 @@ export const skills = [
   { name: 'CSS', icon: 'palette', level: 'استایل و ریسپانسیو' },
   { name: 'JavaScript', icon: 'bolt', level: 'تعامل و منطق' },
   { name: 'طراحی UI', icon: 'code', level: 'رابط کاربری و تایپوگرافی' },
+  { name: 'وایب کدینگ', icon: 'spark', level: 'ساخت سریع با هوش مصنوعی' },
 ]
 
 export const projects = [
