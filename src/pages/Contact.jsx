@@ -10,38 +10,38 @@ function PlaneArt() {
     <svg className="cta-art" viewBox="0 0 320 240" fill="none" aria-hidden="true">
       <defs>
         <radialGradient id="pa-glow" cx="50%" cy="50%" r="50%">
-          <stop offset="0" stopColor="#3aa8ff" stopOpacity="0.55" />
-          <stop offset="1" stopColor="#3aa8ff" stopOpacity="0" />
+          <stop offset="0" stopColor="#4FC3F7" stopOpacity="0.55" />
+          <stop offset="1" stopColor="#4FC3F7" stopOpacity="0" />
         </radialGradient>
         <linearGradient id="pa-a" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#9bf8ff" />
-          <stop offset="1" stopColor="#3a9bff" />
+          <stop offset="0" stopColor="#4FC3F7" />
+          <stop offset="1" stopColor="#4FC3F7" />
         </linearGradient>
         <linearGradient id="pa-b" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#2f7bff" />
-          <stop offset="1" stopColor="#2447d8" />
+          <stop offset="0" stopColor="#4FC3F7" />
+          <stop offset="1" stopColor="#FF8C00" />
         </linearGradient>
         <linearGradient id="pa-c" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#4a8dff" />
-          <stop offset="1" stopColor="#6a4dff" />
+          <stop offset="0" stopColor="#4FC3F7" />
+          <stop offset="1" stopColor="#FF8C00" />
         </linearGradient>
       </defs>
 
       <circle cx="160" cy="122" r="96" fill="url(#pa-glow)" />
 
-      <ellipse cx="160" cy="122" rx="138" ry="60" transform="rotate(-18 160 122)" stroke="rgba(110,170,255,0.42)" strokeWidth="1.2" />
-      <ellipse cx="160" cy="122" rx="104" ry="40" transform="rotate(22 160 122)" stroke="rgba(150,120,255,0.3)" strokeWidth="1.1" />
+      <ellipse cx="160" cy="122" rx="138" ry="60" transform="rotate(-18 160 122)" stroke="rgba(79,195,247,0.42)" strokeWidth="1.2" />
+      <ellipse cx="160" cy="122" rx="104" ry="40" transform="rotate(22 160 122)" stroke="rgba(255,140,0,0.3)" strokeWidth="1.1" />
 
-      <circle cx="40" cy="92" r="6.5" fill="#38ecdc" />
-      <circle cx="262" cy="34" r="6" fill="#a46bff" />
-      <circle cx="52" cy="198" r="5.5" fill="#38d9f0" />
-      <circle cx="284" cy="170" r="2.6" fill="#8d9cff" />
+      <circle cx="40" cy="92" r="6.5" fill="#4FC3F7" />
+      <circle cx="262" cy="34" r="6" fill="#FF8C00" />
+      <circle cx="52" cy="198" r="5.5" fill="#4FC3F7" />
+      <circle cx="284" cy="170" r="2.6" fill="#4FC3F7" />
 
       <g transform="translate(72 44) scale(0.88)">
         <path d="M18 96 L182 30 L74 118 Z" fill="url(#pa-a)" />
         <path d="M182 30 L74 118 L98 128 Z" fill="url(#pa-b)" />
         <path d="M182 30 L98 128 L148 166 Z" fill="url(#pa-c)" />
-        <path d="M74 118 L98 128 L78 160 Z" fill="#1c3cb4" />
+        <path d="M74 118 L98 128 L78 160 Z" fill="#1a1a1a" />
         <path d="M18 96 L182 30" stroke="rgba(255,255,255,0.55)" strokeWidth="1.2" />
       </g>
     </svg>
