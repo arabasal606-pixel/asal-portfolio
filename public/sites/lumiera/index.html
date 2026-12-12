@@ -70,7 +70,8 @@ h1 .it{font-style:normal;background:linear-gradient(100deg,var(--gold) 10%,var(-
 .stack .p3{inset:auto 18% -4% 12%;height:150px;background:rgba(255,255,255,.045);border-color:var(--line2);display:flex;align-items:center;gap:14px;padding:0 20px;backdrop-filter:blur(6px)}
 .avail{display:flex;gap:8px;align-items:center}
 .avail .dot{width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 10px #34d399;font-style:normal}
-.p-ic{position:absolute;inset:0;display:grid;place-items:center;font-size:84px;opacity:.85}
+.p-ic{position:absolute;inset:0;overflow:hidden}
+.p-ic img{width:100%;height:100%;object-fit:cover;opacity:.85;display:block}
 .p-cap{position:absolute;bottom:14px;inset-inline:14px;font-size:12px;color:rgba(255,255,255,.75);background:rgba(5,5,5,.5);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
 .p-cap b{color:var(--gold)}
 .p3 .av-txt b{display:block;font-size:14px}
@@ -99,7 +100,8 @@ h2{font-size:clamp(26px,3.6vw,42px);font-weight:900;letter-spacing:-1px;margin-t
 .svc .card::after{content:"";position:absolute;inset-inline-start:-40%;top:-40%;width:130%;height:130%;background:radial-gradient(circle,rgba(216,178,124,.09),transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
 .svc .card:hover{border-color:var(--ring)}
 .svc .card:hover::after{opacity:1}
-.svc .ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:21px;background:linear-gradient(135deg,rgba(216,178,124,.22),rgba(216,178,124,.06));border:1px solid var(--ring);margin-bottom:16px}
+.svc .ic{width:72px;height:72px;border-radius:14px;overflow:hidden;border:1px solid var(--ring);margin-bottom:16px;background:var(--surface)}
+.svc .ic img{width:100%;height:100%;object-fit:cover;display:block}
 .svc h3{font-size:17px;font-weight:800;letter-spacing:-.3px}
 .svc p{font-size:13.5px;color:var(--muted);margin-top:7px;min-height:56px}
 .svc .meta{display:flex;align-items:center;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px dashed rgba(255,255,255,.1)}
@@ -121,7 +123,7 @@ h2{font-size:clamp(26px,3.6vw,42px);font-weight:900;letter-spacing:-1px;margin-t
 @media(max-width:800px){.gal{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.gal{grid-template-columns:1fr}}
 .g-item{aspect-ratio:4/5;border-radius:var(--r-card);position:relative;overflow:hidden;border:1px solid var(--line)}
-.g-item .art{position:absolute;inset:0;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.g-item .art{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .g-item:hover .art{transform:scale(1.06)}
 .g-item .lbl{position:absolute;bottom:0;inset-inline:0;padding:14px;background:linear-gradient(transparent,rgba(3,3,3,.85) 60%)}
 .g-item .lbl b{font-size:14px}
@@ -145,6 +147,8 @@ h2{font-size:clamp(26px,3.6vw,42px);font-weight:900;letter-spacing:-1px;margin-t
 @media(max-width:900px){.plans{grid-template-columns:1fr;max-width:440px;margin-inline:auto}}
 .pl{background:var(--surface2);border:1px solid var(--line);border-radius:18px;padding:30px 26px;display:flex;flex-direction:column;position:relative}
 .pl.hot{background:linear-gradient(180deg,#15100a,#0b0906);border-color:var(--ring);box-shadow:0 0 0 1px var(--ring),var(--sh-float)}
+.pl .pl-img{height:150px;border-radius:12px;overflow:hidden;margin-bottom:18px;border:1px solid var(--line)}
+.pl .pl-img img{width:100%;height:100%;object-fit:cover;display:block}
 .pl .pop{position:absolute;top:-12px;inset-inline-start:22px;background:linear-gradient(135deg,var(--gold),var(--gold-deep));color:#171208;font-size:11px;font-weight:800;border-radius:99px;padding:4px 14px}
 .pl h3{font-size:17px;font-weight:800}
 .pl .amt{font-size:32px;font-weight:900;letter-spacing:-1.2px;margin:14px 0 2px}
@@ -208,8 +212,8 @@ footer{border-top:1px solid var(--line);padding:54px 0 30px;background:var(--sur
       </div>
     </div>
     <div class="stack">
-      <div class="ph p1"><div class="p-ic">💆‍♀️</div><div class="p-cap">فیشال تخصصی <b>Gold Ritual</b> — ۹۰ دقیقه</div></div>
-      <div class="ph p2"><div class="p-ic">💅</div><div class="p-cap">ناخن و <b>طراحی مانیکور</b> سفارشی</div></div>
+      <div class="ph p1"><div class="p-ic"><img src="img/hero_1.jpg" alt="فیشال"></div><div class="p-cap">فیشال تخصصی <b>Gold Ritual</b> — ۹۰ دقیقه</div></div>
+      <div class="ph p2"><div class="p-ic"><img src="img/hero_2.jpg" alt="ناخن"></div><div class="p-cap">ناخن و <b>طراحی مانیکور</b> سفارشی</div></div>
       <div class="ph p3">
         <span class="avail"><i class="dot"></i></span>
         <div class="av-txt"><b>امروز ۳ وقت آزاد دارید</b><span>ساعت ۱۴:۰۰ · ۱۶:۳۰ · ۱۹:۰۰</span></div>
@@ -238,17 +242,17 @@ footer{border-top:1px solid var(--line);padding:54px 0 30px;background:var(--sur
     <a class="pill-btn pill-frost rv" href="#plans">مشاهده تعرفه‌ها</a>
   </div>
   <div class="svc">
-    <div class="card rv"><div class="ic">✨</div><h3>فیشال تخصصی</h3><p>پاکسازی عمیق، لایه‌برداری ملایم و ماساژ لیفتینگ متناسب با نوع پوست شما.</p>
+    <div class="card rv"><div class="ic"><img src="img/svc_facial.jpg" alt="فیشال تخصصی"></div><h3>فیشال تخصصی</h3><p>پاکسازی عمیق، لایه‌برداری ملایم و ماساژ لیفتینگ متناسب با نوع پوست شما.</p>
       <div class="meta"><span class="price">از ۱,۸۵۰,۰۰۰ تومان</span><span class="dur">۶۰–۹۰ دقیقه</span></div></div>
-    <div class="card rv"><div class="ic">💅</div><h3>ناخن و مانیکور</h3><p>کیور، ژلیش، کاشت و طراحی سفارشی با استریک کامل ابزار و متریال اورجینال.</p>
+    <div class="card rv"><div class="ic"><img src="img/svc_nails.jpg" alt="ناخن و مانیکور"></div><h3>ناخن و مانیکور</h3><p>کیور، ژلیش، کاشت و طراحی سفارشی با استریک کامل ابزار و متریال اورجینال.</p>
       <div class="meta"><span class="price">از ۹۵۰,۰۰۰ تومان</span><span class="dur">۴۵–۱۲۰ دقیقه</span></div></div>
-    <div class="card rv"><div class="ic">🌹</div><h3>میکروبلیدینگ ابرو</h3><p>طراحی متناسب با فرم صورت با هاشور طبیعی و پیگمنت‌های نیمه‌دائمی.</p>
+    <div class="card rv"><div class="ic"><img src="img/svc_brows.jpg" alt="میکروبلیدینگ ابرو"></div><h3>میکروبلیدینگ ابرو</h3><p>طراحی متناسب با فرم صورت با هاشور طبیعی و پیگمنت‌های نیمه‌دائمی.</p>
       <div class="meta"><span class="price">از ۴,۲۰۰,۰۰۰ تومان</span><span class="dur">۲ جلسه</span></div></div>
-    <div class="card rv"><div class="ic">⚡</div><h3>لیزر موهای زائد</h3><p>دستگاه الکسندرایت نسل جدید با پنل خنک‌کننده و بدون درد، زیر نظر پزشک.</p>
+    <div class="card rv"><div class="ic"><img src="img/svc_laser.jpg" alt="لیزر موهای زائد"></div><h3>لیزر موهای زائد</h3><p>دستگاه الکسندرایت نسل جدید با پنل خنک‌کننده و بدون درد، زیر نظر پزشک.</p>
       <div class="meta"><span class="price">از ۲,۴۰۰,۰۰۰ تومان</span><span class="dur">۸ عدد</span></div></div>
-    <div class="card rv"><div class="ic">🧖‍♀️</div><h3>پاکسازی و ماسک</h3><p>پکیج پوست‌شادابی: بخور، استخراج کمدون، ماسک روشن‌کننده و سировیتامین C.</p>
+    <div class="card rv"><div class="ic"><img src="img/svc_mask.jpg" alt="پاکسازی و ماسک"></div><h3>پاکسازی و ماسک</h3><p>پکیج پوست‌شادابی: بخور، استخراج کمدون، ماسک روشن‌کننده و سировیتامین C.</p>
       <div class="meta"><span class="price">از ۱,۴۰۰,۰۰۰ تومان</span><span class="dur">۵۰ دقیقه</span></div></div>
-    <div class="card rv"><div class="ic">💇‍♀️</div><h3>مو و رنگ</h3><p>کراتین، پروتئین‌تراپی، بالیاژ و رنگ‌های بدون‌آمونیاک با مشاوره قبل از سرویس.</p>
+    <div class="card rv"><div class="ic"><img src="img/svc_hair.jpg" alt="مو و رنگ"></div><h3>مو و رنگ</h3><p>کراتین، پروتئین‌تراپی، بالیاژ و رنگ‌های بدون‌آمونیاک با مشاوره قبل از سرویس.</p>
       <div class="meta"><span class="price">توافقی</span><span class="dur">۱–۴ ساعت</span></div></div>
   </div>
 </div></section>
@@ -275,12 +279,12 @@ footer{border-top:1px solid var(--line);padding:54px 0 30px;background:var(--sur
     <p class="sec-desc rv">برخی از کارهای انجام‌شده در استودیو — با رضایت و اجازه‌ی مراجعان.</p>
   </div></div>
   <div class="gal">
-    <div class="g-item"><div class="art" style="background:radial-gradient(300px 220px at 30% 20%,#3b2b4d,transparent 65%),linear-gradient(160deg,#241a30,#0c0910)"></div><span class="chip">فیشال</span><div class="lbl"><b>روشن‌سازی پوست HydraGlow</b><span>۳ جلسه · ۹۲٪ رضایت</span></div></div>
-    <div class="g-item"><div class="art" style="background:radial-gradient(300px 220px at 70% 30%,#4d2b33,transparent 65%),linear-gradient(160deg,#2e171d,#120809)"></div><span class="chip">ناخن</span><div class="lbl"><b>مانیکور ژلیش مینیمال</b><span>طراحی فرانسوی مدرن</span></div></div>
-    <div class="g-item"><div class="art" style="background:radial-gradient(300px 220px at 40% 70%,#2b4049,transparent 65%),linear-gradient(160deg,#152a30,#070f12)"></div><span class="chip">ابرو</span><div class="lbl"><b>میکروبلیدینگ هاشوری</b><span>ثبات رنگ ۱۸ ماه</span></div></div>
-    <div class="g-item"><div class="art" style="background:radial-gradient(300px 220px at 60% 25%,#49412b,transparent 65%),linear-gradient(160deg,#2c2712,#100d05)"></div><span class="chip">مو</span><div class="lbl"><b>بالیاژ کاراملی</b><span>رنگ بدون‌آمونیاک</span></div></div>
-    <div class="g-item"><div class="art" style="background:radial-gradient(300px 220px at 25% 60%,#3a2b49,transparent 65%),linear-gradient(160deg,#221231,#0d0713)"></div><span class="chip">پاکسازی</span><div class="lbl"><b>پکیج پوست شاداب</b><span>ماسک ویتامین C</span></div></div>
-    <div class="g-item"><div class="art" style="background:radial-gradient(300px 220px at 75% 70%,#2b4936,transparent 65%),linear-gradient(160deg,#12301f,#06120b)"></div><span class="chip">لیزر</span><div class="lbl"><b>دوره لیزر ۸ ترم</b><span>۸۵٪ کاهش در ۶ ماه</span></div></div>
+    <div class="g-item"><div class="art" style="background-image:url(img/gal_1.jpg)"></div><span class="chip">فیشال</span><div class="lbl"><b>روشن‌سازی پوست HydraGlow</b><span>۳ جلسه · ۹۲٪ رضایت</span></div></div>
+    <div class="g-item"><div class="art" style="background-image:url(img/gal_2.jpg)"></div><span class="chip">ناخن</span><div class="lbl"><b>مانیکور ژلیش مینیمال</b><span>طراحی فرانسوی مدرن</span></div></div>
+    <div class="g-item"><div class="art" style="background-image:url(img/gal_3.jpg)"></div><span class="chip">ابرو</span><div class="lbl"><b>میکروبلیدینگ هاشوری</b><span>ثبات رنگ ۱۸ ماه</span></div></div>
+    <div class="g-item"><div class="art" style="background-image:url(img/gal_4.jpg)"></div><span class="chip">مو</span><div class="lbl"><b>بالیاژ کاراملی</b><span>رنگ بدون‌آمونیاک</span></div></div>
+    <div class="g-item"><div class="art" style="background-image:url(img/gal_5.jpg)"></div><span class="chip">پاکسازی</span><div class="lbl"><b>پکیج پوست شاداب</b><span>ماسک ویتامین C</span></div></div>
+    <div class="g-item"><div class="art" style="background-image:url(img/gal_6.jpg)"></div><span class="chip">لیزر</span><div class="lbl"><b>دوره لیزر ۸ ترم</b><span>۸۵٪ کاهش در ۶ ماه</span></div></div>
   </div>
 </div></section>
 
@@ -305,13 +309,13 @@ footer{border-top:1px solid var(--line);padding:54px 0 30px;background:var(--sur
     <p class="sec-desc rv">تا ۳۰٪ صرفه‌جویی با عضویت ماهانه؛ لغو هر زمان، بدون جریمه.</p>
   </div></div>
   <div class="plans">
-    <div class="pl rv"><h3>برنز</h3><div class="amt">۱,۹۰۰ <small>هزار تومان / ماه</small></div>
+    <div class="pl rv"><div class="pl-img"><img src="img/prod_1.jpg" alt="پکیج برنز"></div><h3>برنز</h3><div class="amt">۱,۹۰۰ <small>هزار تومان / ماه</small></div>
       <ul><li><i>✓</i> یک فیشال پایه (۶۰ دقیقه)</li><li><i>✓</i> یک ژلیش دست</li><li><i>✓</i> ۱۰٪ تخفیف سایر خدمات</li></ul>
       <button class="pill-btn pill-frost">انتخاب پکیج</button></div>
-    <div class="pl hot rv"><span class="pop">محبوب‌ترین ✦</span><h3>گلد</h3><div class="amt">۳,۴۰۰ <small>هزار تومان / ماه</small></div>
+    <div class="pl hot rv"><span class="pop">محبوب‌ترین ✦</span><div class="pl-img"><img src="img/prod_2.jpg" alt="پکیج گلد"></div><h3>گلد</h3><div class="amt">۳,۴۰۰ <small>هزار تومان / ماه</small></div>
       <ul><li><i>✓</i> دو فیشال تخصصی (۹۰ دقیقه)</li><li><i>✓</i> مانیکور + پدیکور</li><li><i>✓</i> یک ماسک پاکسازی</li><li><i>✓</i> ۱۵٪ تخفیف و اولویت رزرو</li></ul>
       <button class="pill-btn pill-gold">انتخاب پکیج</button></div>
-    <div class="pl rv"><h3>پلاتینیوم</h3><div class="amt">۵,۹۰۰ <small>هزار تومان / ماه</small></div>
+    <div class="pl rv"><div class="pl-img"><img src="img/prod_3.jpg" alt="پکیج پلاتینیوم"></div><h3>پلاتینیوم</h3><div class="amt">۵,۹۰۰ <small>هزار تومان / ماه</small></div>
       <ul><li><i>✓</i> همه‌ی خدمات پکیج گلد</li><li><i>✓</i> یک جلسه مو (کراتین/رنگ)</li><li><i>✓</i> مشاوره‌ی فصلی پوست</li><li><i>✓</i> ۲۰٪ تخفیف + سرویس VIP</li></ul>
       <button class="pill-btn pill-frost">انتخاب پکیج</button></div>
   </div>
