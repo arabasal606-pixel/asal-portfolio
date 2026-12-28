@@ -213,8 +213,8 @@ export const projects = [
     gradient: 'linear-gradient(135deg, #4FC3F7, #FF8C00)',
     category: 'وب‌اپ',
     tags: ['React', 'Vite', 'Tailwind CSS'],
-    live: 'https://autozan-24mad4.freebuff.site/',
-    repo: null,
+    live: `${import.meta.env?.BASE_URL ?? './'}sites/autozan/`,
+    repo: `${ghRepo(GH_REPO)}/tree/main/public/sites/autozan`,
   },
 ]
 
