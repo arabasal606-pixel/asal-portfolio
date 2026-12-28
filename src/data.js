@@ -196,6 +196,26 @@ export const projects = [
     live: 'https://site-e63382b806714205b2ad6f846fc99bfc.freebuff.page',
     repo: null,
   },
+  {
+    slug: 'autozan',
+    title: 'اتوزَن · AutoZan',
+    short: 'سایت خدمات تعمیر و نگهداری خودرو',
+    description:
+      'اتوزَن یک وب‌سایت خدماتی برای تعمیر و نگهداری خودرو است؛ شامل تعمیر موتور، گیربکس، ترمز، جلوبندی، برق خودرو، دیاگ و سرویس دوره‌ای — با ثبت درخواست تعمیر به‌صورت آنلاین و معرفی نمونه‌کارها و مقالات آموزشی.',
+    features: [
+      'معرفی خدمات تخصصی با جزئیات و هزینه',
+      'ثبت درخواست تعمیر به‌صورت آنلاین و پیگیری کد',
+      'نمونه‌کارهای تعمیرات و گالری تجهیزات',
+      'مقالات آموزشی برای نگهداری خودرو',
+      'رابط کاربری فارسی و کاملاً ریسپانسیو',
+    ],
+    icon: 'monitor',
+    gradient: 'linear-gradient(135deg, #4FC3F7, #FF8C00)',
+    category: 'وب‌اپ',
+    tags: ['React', 'Vite', 'Tailwind CSS'],
+    live: 'https://autozan-24mad4.freebuff.site/',
+    repo: null,
+  },
 ]
 
 export const categories = ['همه', ...new Set(projects.map((p) => p.category))]
